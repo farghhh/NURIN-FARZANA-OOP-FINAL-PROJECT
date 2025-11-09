@@ -1,0 +1,45 @@
+<!-- profile.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Anime Tracking System</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">IM<span class="logo-anime">anime</span></span>
+            </div>
+            <button class="back-btn" onclick="window.location.href='index.html'">← Back to Home</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>My Watchlist</h1>
+        </div>
+
+        <div class="stats" id="stats"></div>
+        
+        <div class="watchlist-grid" id="watchlist"></div>
+    </div>
+
+    <!-- Review Modal -->
+    <div class="modal" id="reviewModal">
+        <div class="modal-content">
+            <h2>Add Review</h2>
+            <textarea id="reviewText" placeholder="Write your review here..."></textarea>
+            <div class="modal-actions">
+                <button class="btn btn-update" onclick="saveReview()">Save Review</button>
+                <button class="btn" style="background-color: #6b7280;" onclick="closeReviewModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>

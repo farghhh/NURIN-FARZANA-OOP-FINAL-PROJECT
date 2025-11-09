@@ -1,0 +1,82 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none;"><span class="logo-text">IM<span class="logo-anime">anime</span></span></a>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search anime...">
+                <button class="search-btn">🔍</button>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#" id="randomAnimeLink" class="nav-link">
+                    <span class="icon">✍🏻</span>
+                    <span>Random Anime</span>
+                </a>
+                <a href="review.html" class="nav-link">
+                    <span class="icon">✍🏻</span>
+                    <span>View Review</span>
+                </a>
+                <a href="profile.html" class="nav-link">
+                    <span class="icon">📺</span>
+                    <span>My Watchlist</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spotlight Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="spotlight-badge"></div>
+            <h1 class="hero-title"></h1>           
+            <div class="hero-meta">
+                <span class="meta-item"></span>
+                <span class="meta-item"></span>
+                <span class="meta-item"></span>
+                <span class="badge badge-hd"></span>
+                <span class="badge badge-sub"></span>
+                <span class="badge badge-quality">⬇</span>
+            </div>
+            
+            <p class="hero-description"></p>
+            
+            <div class="hero-actions">
+                <button class="btn btn-primary">▶ Detail</button>
+            </div>
+        </div>
+        
+        <div class="hero-nav">
+            <button class="hero-nav-btn">›</button>
+            <button class="hero-nav-btn">‹</button>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section">
+        <div class="container">
+            <h2 class="section-title">Anime</h2>
+            
+            <div class="anime-slider">
+                <div style="text-align: center; padding: 40px; color: white;">Loading anime...</div>
+            </div>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!-- review.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - Anime Tracking System</title>
+    <link rel="stylesheet" href="review.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">IM<span class="logo-anime">anime</span></span>
+            </div>
+            <button class="back-btn" onclick="window.location.href='index.html'">← Back to Home</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h1>Community Reviews & Ratings</h1>
+        </div>
+
+        <div class="rating-section">
+            <div class="rating-grid" id="ratingStats"></div>
+        </div>
+        
+        <h2 style="margin-bottom: 20px; font-size: 28px;">Your Reviews</h2>
+        <div class="reviews-grid" id="reviewsList"></div>
+    </div>
+
+    <!-- Edit Review Modal -->
+    <div class="modal" id="editModal">
+        <div class="modal-content">
+            <h2>Edit Review</h2>
+            <textarea id="editReviewText" placeholder="Write your review here..."></textarea>
+            <div class="modal-actions">
+                <button class="btn btn-edit" onclick="saveEditedReview()">Save Changes</button>
+                <button class="btn" style="background-color: #6b7280;" onclick="closeEditModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="review.js"></script>
+
+</body>
+</html>
